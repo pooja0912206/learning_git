@@ -1,0 +1,12 @@
+/* Targets the h1 tag and changes its color and size */
+h1 {
+    color: blue;
+    font-size: 24px;
+}
+
+/* Targets the p tag and adds spacing */
+p {
+    color: #333;
+    line-height: 1.6;
+    margin-top: 10px;
+}   
